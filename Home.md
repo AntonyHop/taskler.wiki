@@ -11,6 +11,7 @@ God create controllers in controller folder.
 Function index is it main page of controller
 If you want using this code you want create config.php and paste this:
 
+<pre>
 ><?php
 >//CONTROLLER SETTINGS
 >define("CONTROLLER_PREFIX","_con");
@@ -26,3 +27,4 @@ If you want using this code you want create config.php and paste this:
 >define("DB_NAME","u747255115_db");
 >//tpl_setup
 >define("TPL_FOLDER", "tpl");
+</pre>
