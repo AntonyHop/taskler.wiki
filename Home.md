@@ -12,7 +12,7 @@ Function index is it main page of controller
 </p>
 
 <p>If you want using this code you want create config.php and paste this:</p>
-
+<p>
 <?php
 /**
  * Created by PhpStorm.
@@ -36,3 +36,4 @@ define("DB_PASSWORT","B2FqIebbM2d1");
 define("DB_NAME","u747255115_db");
 //tpl_setup
 define("TPL_FOLDER", "tpl");
+</p>
