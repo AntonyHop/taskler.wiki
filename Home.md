@@ -12,7 +12,6 @@ Function index is it main page of controller
 If you want using this code you want create config.php and paste this:
 
 <pre>
- ><?php
  //CONTROLLER SETTINGS
  define("CONTROLLER_PREFIX","_con");
  define("HOME_CONTROL","main".CONTROLLER_PREFIX);
