@@ -12,6 +12,7 @@ Function index is it main page of controller
 If you want using this code you want create config.php and paste this:
 
 <pre>
+\<?php
  //CONTROLLER SETTINGS
  define("CONTROLLER_PREFIX","_con");
  define("HOME_CONTROL","main".CONTROLLER_PREFIX);
@@ -20,10 +21,10 @@ If you want using this code you want create config.php and paste this:
  define("MODEL_PREFIX","_mod");
  define("MODEL","model");
  //DB SETUP
- define("DBHOST","mysql.hostinger.com.ua");
- define("DB_USERNAME","u747255115_root");
- define("DB_PASSWORT","B2FqIebbM2d1");
- define("DB_NAME","u747255115_db");
+ define("DBHOST","*");
+ define("DB_USERNAME","*");
+ define("DB_PASSWORT","*");
+ define("DB_NAME","*");
  //tpl_setup
  define("TPL_FOLDER", "tpl");
 </pre>
