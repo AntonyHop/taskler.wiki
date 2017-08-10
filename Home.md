@@ -12,8 +12,15 @@ Function index is it main page of controller
 </p>
 
 <p>If you want using this code you want create config.php and paste this:</p>
-<code>
+
 <?php
+/**
+ * Created by PhpStorm.
+ * User: 2
+ * Date: 01.07.2016
+ * Time: 12:54
+ */
+
 //CONTROLLER SETTINGS
 define("CONTROLLER_PREFIX","_con");
 define("HOME_CONTROL","main".CONTROLLER_PREFIX);
@@ -22,14 +29,10 @@ define("CONTROLLER","controller");
 
 define("MODEL_PREFIX","_mod");
 define("MODEL","model");
-
 //DB SETUP
-define("DBHOST","localdost");
-define("DB_USERNAME","user");
-define("DB_PASSWORT","pass");
-define("DB_NAME","db-name");
+define("DBHOST","mysql.hostinger.com.ua");
+define("DB_USERNAME","u747255115_root");
+define("DB_PASSWORT","B2FqIebbM2d1");
+define("DB_NAME","u747255115_db");
 //tpl_setup
 define("TPL_FOLDER", "tpl");
-
-</code>
-
